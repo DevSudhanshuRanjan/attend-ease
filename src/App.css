@@ -1,6 +1,8 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+#root {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
 
 .card {
   backdrop-filter: blur(16px) saturate(180%);
@@ -11,7 +13,7 @@
 }
 
 input {
-  color: #ffffff;
+  color: ffffff;
   outline: none;
   border: none;
   border-radius: 5px;
@@ -26,27 +28,31 @@ table {
   width: 100%;
   margin-top: 20px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  table-layout: auto;
+  overflow: hidden;
 }
 
 th,
 td {
   border: 1px solid #ddd;
-  padding: 6px 4px; /* Smaller padding on small screens */
+  padding: 12px;
   text-align: center;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: normal; /* Allow text to wrap */
 }
 
 th {
   background-color: #123233;
   color: #ffffff;
   font-weight: bold;
+  text-transform: uppercase;
 }
 
 tr {
   background-color: #034c53;
+}
+
+tr:hover {
+  background-color: #007074;
+  color: #ffffff;
+  transition: 0.3s ease-in-out;
 }
 
 ::-webkit-scrollbar {
